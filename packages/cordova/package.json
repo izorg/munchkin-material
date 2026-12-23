@@ -62,11 +62,11 @@
   },
   "devDependencies": {
     "@mui/material": "9.6.0",
-    "@sentry/react": "11.18.0",
+    "@sentry/react": "11.29.0",
     "@totalpave/cordova-plugin-insets": "0.4.7",
     "@types/cordova": "11.0.3",
     "@types/parcel-env": "0.0.9",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "com-darryncampbell-cordova-plugin-intent": "2.2.0",
     "cordova": "13.0.0",
@@ -79,17 +79,17 @@
     "cordova-plugin-headercolor": "1.0.0",
     "cordova-plugin-insomnia": "4.3.0",
     "cordova-plugin-ionic-keyboard": "2.2.0",
-    "cordova-plugin-purchase": "13.20.0",
+    "cordova-plugin-purchase": "13.20.1",
     "cordova-plugin-purchase-storekit2": "1.1.0",
     "cordova-plugin-statusbar": "4.0.0",
     "cordova-plugin-vibration": "3.1.1",
     "cordova-plugin-web-share": "1.4.2",
     "cordova-support-android-plugin": "2.0.4",
-    "core-js": "3.51.0",
+    "core-js": "3.52.0",
     "parcel": "2.16.4",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "8.5.3",
-    "rimraf": "6.1.4"
+    "react-router": "8.5.5",
+    "rimraf": "6.1.6"
   }
 }

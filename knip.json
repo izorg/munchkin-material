@@ -3,7 +3,6 @@
   "ignoreDependencies": [
     "@parcel/*",
     "@semantic-release/*",
-    "conventional-changelog-conventionalcommits",
     "cordova-*",
     "semantic-release"
   ],
